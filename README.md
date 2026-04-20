@@ -15,8 +15,6 @@ Analysis of voltage-current feedback NMOS amplifier including gain, impedance, b
 
 
 
-\---
-
 
 
 \## 📘 Course
