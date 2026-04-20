@@ -1,0 +1,50 @@
+Title: C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ED 2\ödevler\ödev2\LTspice\Draft2 geri beslemeli.net
+Date: Sat Dec 27 16:00:14 2025
+Plotname: Operating Point
+Flags: real
+No. Variables: 20
+No. Points:            1
+Offset:    0.0000000000000000e+00
+Command: Linear Technology Corporation LTspice
+Variables:
+	0	V(n004)	voltage
+	1	V(n001)	voltage
+	2	V(n002)	voltage
+	3	V(n006)	voltage
+	4	V(n003)	voltage
+	5	V(n005)	voltage
+	6	V(vo)	voltage
+	7	I(R2)	device_current
+	8	I(Rd)	device_current
+	9	I(Vdd)	device_current
+	10	I(RF)	device_current
+	11	I(VIN)	device_current
+	12	I(C1)	device_current
+	13	I(RS1)	device_current
+	14	Id(M1)	device_current
+	15	Ig(M1)	device_current
+	16	Is(M1)	device_current
+	17	I(RSF)	device_current
+	18	I(R)	device_current
+	19	I(R1)	device_current
+Values:
+0		1.789323823670173e-16
+	1.500000000000000e+01
+	1.492099997786023e+01
+	1.469812197648785e-02
+	0.000000000000000e+00
+	1.789323823670191e-02
+	4.392813038993538e-02
+	1.192882549113460e-07
+	7.900002213976975e-05
+	-1.471005074205126e-04
+	-6.798119702583102e-05
+	1.789323823670172e-19
+	1.789323823670172e-19
+	7.900002273904738e-05
+	7.900000742466773e-05
+	0.000000000000000e+00
+	-7.900000742466773e-05
+	1.469812197648785e-04
+	1.789323823670172e-19
+	6.810048528074227e-05
